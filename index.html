@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather forcast</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="weather-card">
+
+    <div class="search-bar">
+      <input type="text" id="cityInput" placeholder="Search city...">
+      <button onclick="getWeather()">🌞</button>
+    </div>
+
+    <div class="weather-info">
+      <h2 id="city">City</h2>
+      <h1 id="temp">--°C</h1>
+      <p id="condition">Condition</p>
+    </div>
+
+    <div class="extra-info">
+      <div>
+        <p>Humidity</p>
+        <span id="humidity">--%</span>
+      </div>
+      <div>
+        <p>Wind</p>
+        <span id="wind">-- km/h</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="weather.js"></script>
+<button onclick="getWeather()"></button>
+
+</body>
+</html>
